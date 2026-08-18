@@ -22,17 +22,18 @@ This repository contains the multi-scale Pathomics datasets generated from Whole
 
 ## 📁 Directory Structure & File Specifications
 
+```text
 .
-├── <COHORT>_tumor_patch_prediction_txt/
-├── <COHORT>_lym_patch_prediction_txt/
-├── <COHORT>_tissue_level_tumor_til_map/
-├── <COHORT>_tia_vs_sbu_tumor_segmentation/
-├── <COHORT>_hovernet_segmentation/
-├── <COHORT>_cellular_level_tumor_til_map/
-├── <COHORT>_8panel_heatmaps/
+├── <COHORT>tumor_patch_prediction_txt/
+├── <COHORT>lym_patch_prediction_txt/
+├── <COHORT>tissue_level_tumor_til_map/
+├── <COHORT>tia_vs_sbu_tumor_segmentation/
+├── <COHORT>hovernet_segmentation/
+├── <COHORT>cellular_level_tumor_til_map/
+├── <COHORT>8panel_heatmaps/
 ├── tcga_metadata.xlsx
 └── usage_notes.xlsx
-
+```
 * Note: `<COHORT>` can be either `TCGA_COAD_` or `TCGA_READ_`.
 
 --------
@@ -60,9 +61,9 @@ This repository contains the multi-scale Pathomics datasets generated from Whole
   * **Format**: Standardized PNG images
   * **Resolution Mapping**: **$1\text{ pixel} = \text{one } 50 \times 50\,\mu\text{m patch at } 40\times\text{ magnification}$**.
   * **Color Encoding**:
-    * 🟨 **Yellow**: Tumor regions
-    * 🟥 **Red**: Lymphocytes / Tumor-Infiltrating Lymphocytes (TILs)
-    * ⬜/⬛ **Gray**: Non-tumor / non-lymph tissue regions
+    * **Yellow**: Tumor regions
+    * **Red**: Lymphocytes / Tumor-Infiltrating Lymphocytes (TILs)
+    * **Gray**: Non-tumor / non-lymph tissue regions
   * **Interpretation**: Generates low-resolution spatial maps reflecting tissue-level and cellular-level Tumor-TIL spatial interaction architectures.
 
 ### 3. External Validation Segmentation Masks (`png`)
@@ -84,7 +85,7 @@ This repository contains the multi-scale Pathomics datasets generated from Whole
     * `3`: **Connective** 
     * `4`: **Dead**
     * `5`: **Non-neoplastic Epithelial**
-  * **Interpretation**: Detailed nuclear segmentation and cell-type classification results generated via HoverNet.
+  * **Interpretation**: Detailed level nuclear segmentation and cell-type classification results generated via HoverNet.
 
 ### 5. Summary Composite Visualization Heatmaps (`.png`)
 
